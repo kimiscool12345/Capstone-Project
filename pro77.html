@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INFINITY GOD MODE NAVBAR</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap');
+
+        body {
+            margin: 0;
+            font-family: 'Orbitron', sans-serif;
+            background: radial-gradient(circle at center, #000000 0%, #0a001f 40%, #1a0033 70%, #330066 100%);
+            animation: cosmicBG 20s infinite alternate ease-in-out;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        @keyframes cosmicBG {
+            0% {
+                background: radial-gradient(circle, #000 0%, #1a0033 80%);
+            }
+
+            50% {
+                background: radial-gradient(circle, #000 0%, #6600cc 70%, #ff00ff 100%);
+            }
+
+            100% {
+                background: radial-gradient(circle, #000 0%, #00ffff 70%, #ffff00 100%);
+            }
+        }
+
+        .topnav {
+            display: flex;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.85);
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 4px solid #ff00ff;
+            box-shadow: 0 0 50px #ff00ff, 0 0 100px #00ffff, inset 0 0 40px #ffff00;
+        }
+
+        .topnav::before {
+            content: "";
+            position: absolute;
+            width: 300%;
+            height: 300%;
+            background: conic-gradient(#ff0000, #ff00ff, #00ffff, #ffff00, #ff0000);
+            animation: spin 15s linear infinite;
+            z-index: 0;
+            filter: blur(80px);
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .topnav a {
+            z-index: 1;
+            color: white;
+            text-decoration: none;
+            font-size: 1.4em;
+            padding: 14px 28px;
+            margin: 0 10px;
+            position: relative;
+            transition: all 0.3s ease-in-out;
+            text-shadow: 0 0 15px #ff00ff, 0 0 30px #00ffff, 0 0 60px #ffff00;
+        }
+
+        .topnav a::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0%;
+            height: 3px;
+            background: linear-gradient(90deg, #ff0000, #ff00ff, #00ffff, #ffff00);
+            transition: 0.5s;
+            border-radius: 10px;
+            transform: translateX(-50%);
+            box-shadow: 0 0 20px #ff00ff, 0 0 30px #00ffff;
+        }
+
+        .topnav a:hover::after {
+            width: 100%;
+        }
+
+        .topnav a:hover {
+            transform: scale(1.2) rotate(1deg);
+            color: #000;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 0 40px #ff00ff, 0 0 80px #00ffff, 0 0 120px #ffff00;
+        }
+
+        .topnav a.active {
+            background: linear-gradient(90deg, #ff0000, #ff00ff, #00ffff, #ffff00);
+            color: #000;
+            border-radius: 12px;
+            box-shadow: 0 0 60px #ff00ff, 0 0 100px #00ffff, 0 0 150px #ffff00;
+            animation: pulse 2s infinite alternate;
+        }
+
+        @keyframes pulse {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.25);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="topnav">
+        <a class="active" href="#home">⚡ Home</a>
+        <a href="#about">🔥 About</a>
+        <a href="#contact">🌍 Contact</a>
+        <a href="#gallery">🌌 Gallery</a>
+    </div>
+</body>
+
+</html>
